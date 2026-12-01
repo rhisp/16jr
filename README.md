@@ -2,9 +2,9 @@
 
 *Ponencias invitadas* 
 
-* Alexander Kowarik **From Methodological
+* Alexander Kowarik [**From Methodological
 Innovation to Statistical
-Production
+Production](https://github.com/rhisp/16jr/blob/main/kowarik_spanishR_2026_11.pdf)
 The strategic role of R** 
 
 * Paula Moraga, Ph.D. 
