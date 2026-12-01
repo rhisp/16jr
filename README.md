@@ -1,7 +1,13 @@
 # 16jr
 
-*Ponencia invitada* 
-Paula Moraga, Ph.D. 
+*Ponencias invitadas* 
+
+* Alexander Kowarik **From Methodological
+Innovation to Statistical
+Production
+The strategic role of R** 
+
+* Paula Moraga, Ph.D. 
 Associate Professor of Statistics
 King Abdullah University of Science
 and Technology (KAUST), Saudi Arabia
