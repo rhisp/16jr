@@ -4,8 +4,8 @@
 
 * Alexander Kowarik [**From Methodological
 Innovation to Statistical
-Production](https://github.com/rhisp/16jr/blob/main/kowarik_spanishR_2026_11.pdf)
-The strategic role of R** 
+Production The strategic role of R**](https://github.com/rhisp/16jr/blob/main/kowarik_spanishR_2026_11.pdf)
+
 
 * Paula Moraga, Ph.D. 
 Associate Professor of Statistics
