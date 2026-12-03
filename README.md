@@ -29,3 +29,12 @@ and Technology (KAUST), Saudi Arabia
 * [Innovación docente con R. Una (segunda) propuesta con IA](https://kamecon.github.io/innovacionDocente/congresoR26_agent/innovacion-docente-agentes.html). Kamal Romero
 
 ## Sesión 6
+
+
+## Sesión 7
+
+* SEGQCC: un paquete de R para el control estadístico de procesos que presentan cambios en media o
+en varianza . Jaime Pinilla Domínguez; Departamento de Métodos Cuantitativos en Economía y Gestión,
+Universidad de Las Palmas de Gran Canaria
+Christian González Martel; Departamento de Métodos Cuantitativos en Economía y Gestión,
+Universidad de Las Palmas de Gran Canaria
