@@ -26,5 +26,6 @@ and Technology (KAUST), Saudi Arabia
 
 ## Sesión 5 Enseñanza y aprendizaje
 * [From Hobby to PhD with R](https://kaizen-r.github.io/others/FromHobbyToPhDwR) Nicolas Leconte Demarsy
+* [Innovación docente con R. Una (segunda) propuesta con IA](https://kamecon.github.io/innovacionDocente/congresoR26_agent/innovacion-docente-agentes.html). Kamal Romero
 
 ## Sesión 6
