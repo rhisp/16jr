@@ -31,7 +31,7 @@ and Technology (KAUST), Saudi Arabia
 ## Sesión 6
 
 
-## Sesión 7
+## Sesión 7 Calidad y medio ambiente
 
 * SEGQCC: un paquete de R para el control estadístico de procesos que presentan cambios en media o
 en varianza . Jaime Pinilla Domínguez; Departamento de Métodos Cuantitativos en Economía y Gestión,
