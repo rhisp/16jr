@@ -38,3 +38,9 @@ en varianza](https://github.com/rhisp/16jr/blob/main/SEGQCC_presentacion_JPinill
 Universidad de Las Palmas de Gran Canaria
 Christian González Martel; Departamento de Métodos Cuantitativos en Economía y Gestión,
 Universidad de Las Palmas de Gran Canaria
+
+
+## Posters
+
+*[R para la automatización reproducible de ensayos de aptitud acreditados según ISO/IEC 17043] Emilio L. Cano ,Cristina Nieves , Carmen Lancho
+Shapypro, S.L.U. Research Centre for Intelligent Information Technologies (CETINIA-DSLAB), Rey Juan Carlos Universit
