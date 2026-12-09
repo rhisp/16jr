@@ -23,7 +23,7 @@ and Technology (KAUST), Saudi Arabia
 * [De la encuesta al escaño](https://joscani.github.io/bayesian-metaanalisis/generales/corta.html) José Luis Cañadas Reche
 
 ## Sesión 4 Biostatnet
-* [PROreg: An R package providing a comprehensive framework for analysing patient-reported outcomes] Josu Najera-Zuloaga
+* [PROreg: An R package providing a comprehensive framework for analysing patient-reported outcomes](https://github.com/rhisp/16jr/blob/main/PROreg_talk.pdf) Josu Najera-Zuloaga
 
 ## Sesión 5 Enseñanza y aprendizaje
 * [From Hobby to PhD with R](https://kaizen-r.github.io/others/FromHobbyToPhDwR) Nicolas Leconte Demarsy
